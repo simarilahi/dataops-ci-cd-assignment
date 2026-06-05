@@ -8,14 +8,14 @@ def extract():
     return df
 
 
-# def transform(df):
-#     cleaned_df = df.dropna()
-#     return cleaned_df
-
-
 def transform(df):
-    cleaned_df = df
+    cleaned_df = df.dropna()
     return cleaned_df
+
+
+# def transform(df):
+#     cleaned_df = df
+#     return cleaned_df
 
 def load(df):
 
