@@ -325,5 +325,3 @@ This repository is for education and practical learning. A real production DataO
 
 For this assignment, the most important goal is to understand the core ideas clearly and show that each part of the project runs successfully.
 
-
-### github repo link - https://github.com/Thusharkanth/dataops-ci-cd-assignment
